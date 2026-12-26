@@ -1,36 +1,116 @@
-# DATACORE AI – Intelligent Data Center Planning & Hardware Recommendation Platform
+# 🖥️ DATACORE AI – Intelligent Data Center Planning Platform
 
-Enterprise-grade full-stack data center architecture & hardware recommendation platform built with **React + TypeScript + Tailwind CSS + Recharts** on the frontend and **Node.js + Express + PostgreSQL** on the backend.
+<p align="center">
+  <strong>Transforming Data Center Requirements into Intelligent Hardware Decisions.</strong>
+</p>
 
-## Key Capabilities
+<p align="center">
+  An AI-powered platform designed to analyze customer requirements and recommend suitable hardware configurations for modern data centers.
+</p>
 
-1. **Multi-Step Customer Requirement Collection** (`/analyze`) — Captures business info, 9 workload profiles, performance & SLA targets, rack/cooling/deployment constraints, and CAPEX/OPEX budget with Save Draft & Edit Later support.
-2. **AI Hardware Recommendation Engine** (`backend/src/services/recommendationEngine.ts`) — Evaluates verified Intel Xeon 6/5th Gen, AMD EPYC Turin/Genoa, NVIDIA Grace CPU Superchip, NVIDIA B200/H200/H100/RTX PRO 6000 Blackwell/L40S, and AMD Instinct MI325X/MI300X accelerators along with servers, motherboards, RAM, NVMe/HDD storage, NICs, InfiniBand/Ethernet switches, PSUs, and cooling. Generates **Option A (Budget)**, **Option B (Balanced)**, and **Option C (High Performance)**.
-3. **Hardware Comparison Dashboard** (`/compare`) — Interactive Recharts graphs and side-by-side comparison tables with `Verified Spec`, `Published Benchmark` (MLPerf v4.1/v5.0 & SPECrate2017), and `Market / Cost Estimate` badges.
-4. **Infrastructure Cost Calculator** (`/calculator`) — Live component quantities, transparent formulas, USD (`$`) & INR (`₹`) currency toggle, monthly electricity/operating costs, cost per server, cost per rack, and expansion estimates.
-5. **AI Infrastructure Consultant** (`/consultant`) — Natural language assistant (supports INR ₹ lakh/crore and USD budgets) grounded strictly in the verified PostgreSQL hardware catalogue.
-6. **Customer & Admin Dashboards** (`/dashboard`, `/admin`) — PDF report downloads (`pdfkit`), saved configurations, consultation enquiries (`nodemailer`), and full Admin CRUD + Analytics.
+<p align="center">
+  🌐 <a href="https://datacenter-ai.netlify.app/">Live Demo</a>
+</p>
 
-## Quick Local Run
+---
+
+## 📌 Overview
+
+**DATACORE AI** is an intelligent data center planning and hardware recommendation platform that helps users identify the most suitable hardware components based on their specific infrastructure requirements.
+
+Instead of manually researching processors, GPUs, memory, storage, and other infrastructure components, users can provide their requirements and receive intelligent hardware recommendations.
+
+The platform aims to simplify data center planning by connecting customer requirements with suitable hardware solutions.
+
+## 🎯 Key Features
+
+- **Requirement Analysis:** Understands customer requirements, workloads, and infrastructure needs.
+- **Intelligent Hardware Recommendations:** Helps identify suitable processors, GPUs, and other hardware components.
+- **Performance Optimization:** Focuses on matching hardware capabilities with expected workloads.
+- **Scalable Infrastructure Planning:** Supports planning for different data center requirements.
+- **Simplified Decision Making:** Reduces the complexity of selecting data center hardware.
+- **User-Friendly Interface:** Provides an accessible experience for exploring hardware recommendations.
+
+## ⚙️ How It Works
+
+1. **Input Requirements** – Users provide their data center requirements.
+2. **Requirement Analysis** – The platform analyzes workload and infrastructure needs.
+3. **Hardware Evaluation** – Suitable hardware options are evaluated against the requirements.
+4. **Recommendation** – The platform presents relevant hardware recommendations.
+5. **Infrastructure Planning** – Users can use the recommendations as a starting point for data center planning.
+
+## 🏗️ Core Concept
+
+DATACORE AI focuses on bridging the gap between customer requirements and hardware selection.
+
+| Traditional Approach | DATACORE AI |
+|---|---|
+| Manual hardware research | Intelligent recommendations |
+| Time-consuming comparisons | Simplified evaluation |
+| Complex hardware selection | Requirement-based suggestions |
+| Independent component selection | Infrastructure-focused planning |
+
+## 🛠️ Tech Stack
+
+> Update this section with the exact technologies and frameworks used in your implementation.
+
+- **Frontend:** [Your Frontend Framework]
+- **Styling:** [Your CSS Framework]
+- **AI / Intelligence:** [Your AI Technology]
+- **Deployment:** Netlify
+- **Version Control:** Git & GitHub
+
+## 🚀 Getting Started
+
+Clone the repository:
 
 ```bash
-npm run install:all
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
 ```
 
-In `backend/.env` (optional — runs automatically in `pg-mem` PostgreSQL mode if `DATABASE_URL` is blank, or connects to Supabase/managed PostgreSQL when `DATABASE_URL` is set):
+Navigate to the project directory:
 
 ```bash
-npm run dev:backend
-npm run dev:frontend
+cd YOUR_REPOSITORY
 ```
 
-- Frontend: `http://localhost:5173`
-- Backend API: `http://localhost:5000`
-- Demo Customer: `customer@datacore.ai` / `Customer@123`
-- Demo Admin: `admin@datacore.ai` / `Admin@123`
+Install dependencies:
 
-## Deployment (Vercel + Render + Supabase)
+```bash
+npm install
+```
 
-1. **Database (Supabase / Managed PostgreSQL)**: Create a PostgreSQL instance, run `backend/sql/schema.sql`, and copy the connection URI as `DATABASE_URL`.
-2. **Backend (Render)**: Deploy using `render.yaml` (`rootDir: backend`, `buildCommand: npm install && npm run build`, `startCommand: npm run migrate && npm run seed && npm start`). Set `DATABASE_URL`, `JWT_SECRET`, and `CORS_ORIGIN` (your Vercel URL).
-3. **Frontend (Vercel)**: Deploy using `vercel.json` and set `VITE_API_URL` to your Render backend URL.
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local development URL displayed in your terminal.
+
+## 🌐 Live Application
+
+Explore DATACORE AI:
+
+**https://datacenter-ai.netlify.app/**
+
+## 🔮 Future Enhancements
+
+- AI-powered hardware benchmarking and comparison.
+- Real-time hardware pricing integration.
+- Budget-based data center configuration.
+- Power consumption and cooling cost estimation.
+- Performance-to-cost optimization.
+- Automated infrastructure architecture generation.
+- Exportable hardware recommendation reports.
+
+## 🎯 Vision
+
+To make data center infrastructure planning smarter, faster, and more accessible by transforming complex hardware selection into an intelligent, requirement-driven process.
+
+---
+
+<p align="center">
+  <strong>DATACORE AI</strong><br/>
+  Intelligent Decisions. Optimized Infrastructure. Smarter Data Centers.
+</p>
